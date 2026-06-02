@@ -1,0 +1,89 @@
+/* Базовые настройки */			
+body {			
+font-family: 'Arial', sans-serif;			
+color: #fff;			
+margin: 0;			
+padding: 0;			
+background-color: #1a1a1a; /* Тёмный фон как на картинке */			
+}			
+			
+/* Шапка */			
+header nav ul {			
+display: flex;			
+list-style: none;			
+margin: 0;			
+padding: 0;			
+gap: 20px;			
+}			
+			
+/* Главный баннер */			
+.hero {			
+background: url('path-to-your-image.jpg') no-repeat center center;			
+background-size: cover;			
+padding: 50px 0;			
+text-align: center;			
+}			
+			
+.hero h1 {			
+font-size: 48px;			
+margin-bottom: 10px;			
+}			
+			
+.btn-play {			
+background-color: #4c6ef5; /* Синий акцент */			
+color: #fff;			
+border: none;			
+padding: 10px 20px;			
+border-radius: 5px;			
+cursor: pointer;			
+}			
+			
+.btn-info {			
+background-color: transparent;			
+border: 1px solid #4c6ef5;			
+color: #4c6ef5;			
+padding: 10px 20px;			
+border-radius: 5px;			
+cursor: pointer;			
+}			
+			
+/* Блок "Об игре" */			
+.about {			
+display: flex;			
+justify-content: space-between;			
+padding: 30px 0;			
+}			
+			
+.info-item {			
+display: flex;			
+align-items: center;			
+margin-bottom: 10px;			
+gap: 10px;			
+}			
+			
+/* Системные требования */			
+.requirements {			
+padding: 30px 0;			
+}			
+			
+.req-group {			
+margin-bottom: 20px;			
+}			
+			
+/* Нижний блок */			
+footer {			
+text-align: center;			
+padding: 30px 0;			
+border-top: 1px solid #4c6ef5;			
+}			
+
+  body, html {
+            height: 100%;
+        }
+        .bg {
+            background-image: url("c:\Users\123\Downloads\макет сайта.PNG");
+            height: 100%;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
